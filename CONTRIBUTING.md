@@ -1,12 +1,16 @@
 # How to contribute to ABC User Feedback MCP Server
 
-First of all, thank you so much for taking your time to contribute! ABC User Feedback MCP Server is not very different from any other open source projects. It will
-be fantastic if you help us by doing any of the following:
+As of December 2026, this project no longer accepts pull requests.
 
-- File an issue in [the issue tracker](https://github.com/line/mcp-abc-user-feedback/issues)
-  to report bugs and propose new features and improvements.
-- Ask a question using [the issue tracker](https://github.com/line/mcp-abc-user-feedback/issues).
-- Contribute your work by sending [a pull request](https://github.com/line/mcp-abc-user-feedback/pulls).
+We appreciate everyone who wants to help improve this project.
+
+Please report bugs and share ideas for improvements by [opening an issue][issue-tracker].
+You do not need to provide code. Tell us about the problem you are experiencing or the behavior you
+would like, and we can consider implementing the changes ourselves.
+
+[issue-tracker]: https://github.com/line/mcp-abc-user-feedback/issues
+
+You can also ask questions in the issue tracker.
 
 ## Development
 
@@ -19,12 +23,11 @@ You may use the following npm scripts for development:
 * `npm run build`: Build TypeScript code into JavaScript. The built files will
   be placed in `dist/`.
 
-We lint and build on CI, but it is always nice to check them before
-uploading a pull request.
+We lint and build on CI, but it is always nice to check them during development.
 
 ## Contributor license agreement
 
-When you are sending a pull request and it's a non-trivial change beyond fixing typos, please make sure to sign
+For past non-trivial contributions beyond typo fixes, please make sure to sign
 [the ICLA (individual contributor license agreement)](https://cla-assistant.io/line/mcp-abc-user-feedback). Please
 [contact us](mailto:dl_oss_dev@linecorp.com) if you need the CCLA (corporate contributor license agreement).
 
